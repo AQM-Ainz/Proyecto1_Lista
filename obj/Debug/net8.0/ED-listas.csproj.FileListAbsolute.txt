@@ -1,0 +1,14 @@
+C:\Proyecto1_ImplementacionLista\bin\Debug\net8.0\ED-listas.exe
+C:\Proyecto1_ImplementacionLista\bin\Debug\net8.0\ED-listas.deps.json
+C:\Proyecto1_ImplementacionLista\bin\Debug\net8.0\ED-listas.runtimeconfig.json
+C:\Proyecto1_ImplementacionLista\bin\Debug\net8.0\ED-listas.dll
+C:\Proyecto1_ImplementacionLista\bin\Debug\net8.0\ED-listas.pdb
+C:\Proyecto1_ImplementacionLista\obj\Debug\net8.0\ED-listas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Proyecto1_ImplementacionLista\obj\Debug\net8.0\ED-listas.AssemblyInfoInputs.cache
+C:\Proyecto1_ImplementacionLista\obj\Debug\net8.0\ED-listas.AssemblyInfo.cs
+C:\Proyecto1_ImplementacionLista\obj\Debug\net8.0\ED-listas.csproj.CoreCompileInputs.cache
+C:\Proyecto1_ImplementacionLista\obj\Debug\net8.0\ED-listas.dll
+C:\Proyecto1_ImplementacionLista\obj\Debug\net8.0\refint\ED-listas.dll
+C:\Proyecto1_ImplementacionLista\obj\Debug\net8.0\ED-listas.pdb
+C:\Proyecto1_ImplementacionLista\obj\Debug\net8.0\ED-listas.genruntimeconfig.cache
+C:\Proyecto1_ImplementacionLista\obj\Debug\net8.0\ref\ED-listas.dll
